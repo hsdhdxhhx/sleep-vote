@@ -1,0 +1,29 @@
+# Worlds where SleepVote is active. Only overworld (NORMAL) worlds are supported.
+# Leave empty to apply to all overworlds.
+enabled-worlds:
+  - world
+
+# Percentage of eligible players required to sleep to skip the night (1-100).
+required-percentage: 50
+
+# Delay in ticks before advancing time to morning once the threshold is reached (20 ticks = 1 second).
+skip-delay-ticks: 40
+
+# Clear rain and thunderstorms when skipping the night.
+clear-weather: true
+
+# Exclude players in Creative or Spectator mode from sleep calculations.
+ignore-creative: true
+ignore-spectator: true
+
+# Messages (supports & color codes).
+messages:
+  actionbar-status: "&fSleeping: &a{sleeping}&7/&f{eligible} &7(&e{percentage}%&7)"
+  actionbar-skipping: "&aSkipping night..."
+  night-skipped: "&eGood morning. Night was skipped."
+  status-header: "&eSleepVote status for &f{world}&e:"
+  status-line: "&7Sleeping: &f{sleeping}/{eligible} &7({percentage}%, required: {required})"
+  status-disabled-world: "&cSleepVote is not enabled in this world."
+  reloaded: "&aSleepVote configuration reloaded."
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: /sleepvote <status|reload>"

@@ -1,0 +1,23 @@
+name: SleepVote
+version: '${version}'
+main: io.github.hsdhdxhhx.sleepvote.SleepVotePlugin
+api-version: '1.21'
+description: Percentage-based night skipping for Paper servers.
+author: hsdhdxhhx
+
+commands:
+  sleepvote:
+    description: Check sleep vote status or reload configuration.
+    usage: /sleepvote <status|reload>
+    aliases: [sv]
+
+permissions:
+  sleepvote.admin:
+    description: Allows reloading the SleepVote configuration.
+    default: op
+  sleepvote.status:
+    description: Allows viewing current sleep vote status.
+    default: true
+  sleepvote.ignore:
+    description: Excludes the player from sleep vote calculations.
+    default: false
